@@ -1,0 +1,73 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BSTEngine
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import Foundation
+import Swift
+import VideoProcessSDK
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum BSTBundledResources {
+  public static let bundleName: Swift::String
+  public static let fileNames: [Swift::String]
+  public static func bundle() -> Foundation::Bundle?
+  public static func missingFileNames() -> [Swift::String]
+}
+public var BSTLogEnabled: Swift::Bool
+public enum BSTStabilizeOutputSize : Swift::Int, Swift::Sendable {
+  case uhd4k
+  case qhd2k
+  case hd1080
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+public enum BSTStabilizeStatus : Swift::Int, Swift::Sendable {
+  case succeeded
+  case failed
+  case cancelled
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+public struct BSTStabilizeWarning : Swift::Sendable {
+  public let code: Swift::Int
+  public let message: Swift::String
+  public init(code: Swift::Int, message: Swift::String)
+}
+public struct BSTStabilizeRequest : Swift::Sendable {
+  public var videoPath: Swift::String
+  public var audioPath: Swift::String?
+  public var videoCfgPath: Swift::String
+  public var gyroCfgPath: Swift::String
+  public var outputPath: Swift::String
+  public var outputSize: BSTEngine::BSTStabilizeOutputSize
+  public init(videoPath: Swift::String, audioPath: Swift::String? = nil, videoCfgPath: Swift::String, gyroCfgPath: Swift::String, outputPath: Swift::String, outputSize: BSTEngine::BSTStabilizeOutputSize)
+}
+public struct BSTStabilizeResult : Swift::Sendable {
+  public let status: BSTEngine::BSTStabilizeStatus
+  public let errorCode: Swift::Int
+  public let message: Swift::String
+  public let outputPath: Swift::String
+  public let audioIncluded: Swift::Bool
+  public let warnings: [BSTEngine::BSTStabilizeWarning]
+  public init(status: BSTEngine::BSTStabilizeStatus, errorCode: Swift::Int, message: Swift::String, outputPath: Swift::String, audioIncluded: Swift::Bool, warnings: [BSTEngine::BSTStabilizeWarning])
+}
+final public class BSTStabilizeProcessor : @unchecked Swift::Sendable {
+  public static let shared: BSTEngine::BSTStabilizeProcessor
+  public init()
+  final public func process(request: BSTEngine::BSTStabilizeRequest, progress: ((Swift::Int) -> Swift::Void)?, completion: @escaping (BSTEngine::BSTStabilizeResult) -> Swift::Void)
+  final public func cancel()
+  @objc deinit
+}
+extension BSTEngine::BSTStabilizeOutputSize : Swift::Equatable {}
+extension BSTEngine::BSTStabilizeOutputSize : Swift::Hashable {}
+extension BSTEngine::BSTStabilizeOutputSize : Swift::RawRepresentable {}
+extension BSTEngine::BSTStabilizeStatus : Swift::Equatable {}
+extension BSTEngine::BSTStabilizeStatus : Swift::Hashable {}
+extension BSTEngine::BSTStabilizeStatus : Swift::RawRepresentable {}

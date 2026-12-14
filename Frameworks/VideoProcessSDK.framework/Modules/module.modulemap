@@ -1,0 +1,4 @@
+framework module VideoProcessSDK {
+    header "VideoProcessSDK.h"
+    export *
+}

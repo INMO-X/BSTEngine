@@ -1,0 +1,2341 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "BSTEngine",
+    "printedName": "BSTEngine",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BSTEngine"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTBundledResources",
+        "printedName": "BSTBundledResources",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "bundleName",
+            "printedName": "bundleName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTBundledResourcesO10bundleNameSSvpZ",
+            "mangledName": "$s9BSTEngine19BSTBundledResourcesO10bundleNameSSvpZ",
+            "moduleName": "BSTEngine",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTBundledResourcesO10bundleNameSSvgZ",
+                "mangledName": "$s9BSTEngine19BSTBundledResourcesO10bundleNameSSvgZ",
+                "moduleName": "BSTEngine",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fileNames",
+            "printedName": "fileNames",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTBundledResourcesO9fileNamesSaySSGvpZ",
+            "mangledName": "$s9BSTEngine19BSTBundledResourcesO9fileNamesSaySSGvpZ",
+            "moduleName": "BSTEngine",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTBundledResourcesO9fileNamesSaySSGvgZ",
+                "mangledName": "$s9BSTEngine19BSTBundledResourcesO9fileNamesSaySSGvgZ",
+                "moduleName": "BSTEngine",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "bundle",
+            "printedName": "bundle()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Bundle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bundle",
+                    "printedName": "Foundation.Bundle",
+                    "usr": "c:objc(cs)NSBundle"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BSTEngine19BSTBundledResourcesO6bundleSo8NSBundleCSgyFZ",
+            "mangledName": "$s9BSTEngine19BSTBundledResourcesO6bundleSo8NSBundleCSgyFZ",
+            "moduleName": "BSTEngine",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "missingFileNames",
+            "printedName": "missingFileNames()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BSTEngine19BSTBundledResourcesO16missingFileNamesSaySSGyFZ",
+            "mangledName": "$s9BSTEngine19BSTBundledResourcesO16missingFileNamesSaySSGyFZ",
+            "moduleName": "BSTEngine",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9BSTEngine19BSTBundledResourcesO",
+        "mangledName": "$s9BSTEngine19BSTBundledResourcesO",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BSTEngine"
+      },
+      {
+        "kind": "Var",
+        "name": "BSTLogEnabled",
+        "printedName": "BSTLogEnabled",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:9BSTEngine13BSTLogEnabledSbvp",
+        "mangledName": "$s9BSTEngine13BSTLogEnabledSbvp",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "AccessControl"
+        ],
+        "hasStorage": true,
+        "accessors": [
+          {
+            "kind": "Accessor",
+            "name": "Get",
+            "printedName": "Get()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:9BSTEngine13BSTLogEnabledSbvg",
+            "mangledName": "$s9BSTEngine13BSTLogEnabledSbvg",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "accessorKind": "get"
+          },
+          {
+            "kind": "Accessor",
+            "name": "Set",
+            "printedName": "Set()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:9BSTEngine13BSTLogEnabledSbvs",
+            "mangledName": "$s9BSTEngine13BSTLogEnabledSbvs",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "accessorKind": "set"
+          },
+          {
+            "kind": "Accessor",
+            "name": "Modify",
+            "printedName": "Modify()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:9BSTEngine13BSTLogEnabledSbvM",
+            "mangledName": "$s9BSTEngine13BSTLogEnabledSbvM",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "accessorKind": "_modify"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BSTEngine"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTStabilizeOutputSize",
+        "printedName": "BSTStabilizeOutputSize",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "uhd4k",
+            "printedName": "uhd4k",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeOutputSize.Type) -> BSTEngine.BSTStabilizeOutputSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeOutputSize",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                    "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeOutputSize",
+                        "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                        "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO5uhd4kyA2CmF",
+            "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO5uhd4kyA2CmF",
+            "moduleName": "BSTEngine"
+          },
+          {
+            "kind": "Var",
+            "name": "qhd2k",
+            "printedName": "qhd2k",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeOutputSize.Type) -> BSTEngine.BSTStabilizeOutputSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeOutputSize",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                    "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeOutputSize",
+                        "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                        "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO5qhd2kyA2CmF",
+            "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO5qhd2kyA2CmF",
+            "moduleName": "BSTEngine"
+          },
+          {
+            "kind": "Var",
+            "name": "hd1080",
+            "printedName": "hd1080",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeOutputSize.Type) -> BSTEngine.BSTStabilizeOutputSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeOutputSize",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                    "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeOutputSize",
+                        "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                        "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO6hd1080yA2CmF",
+            "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO6hd1080yA2CmF",
+            "moduleName": "BSTEngine"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BSTEngine.BSTStabilizeOutputSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeOutputSize",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                    "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO8rawValueACSgSi_tcfc",
+            "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO8rawValueACSgSi_tcfc",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO8rawValueSivp",
+            "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO8rawValueSivp",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO8rawValueSivg",
+                "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO8rawValueSivg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO",
+        "mangledName": "$s9BSTEngine22BSTStabilizeOutputSizeO",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTStabilizeStatus",
+        "printedName": "BSTStabilizeStatus",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "succeeded",
+            "printedName": "succeeded",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeStatus.Type) -> BSTEngine.BSTStabilizeStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeStatus",
+                    "printedName": "BSTEngine.BSTStabilizeStatus",
+                    "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BSTEngine.BSTStabilizeStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeStatus",
+                        "printedName": "BSTEngine.BSTStabilizeStatus",
+                        "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BSTEngine18BSTStabilizeStatusO9succeededyA2CmF",
+            "mangledName": "$s9BSTEngine18BSTStabilizeStatusO9succeededyA2CmF",
+            "moduleName": "BSTEngine"
+          },
+          {
+            "kind": "Var",
+            "name": "failed",
+            "printedName": "failed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeStatus.Type) -> BSTEngine.BSTStabilizeStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeStatus",
+                    "printedName": "BSTEngine.BSTStabilizeStatus",
+                    "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BSTEngine.BSTStabilizeStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeStatus",
+                        "printedName": "BSTEngine.BSTStabilizeStatus",
+                        "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BSTEngine18BSTStabilizeStatusO6failedyA2CmF",
+            "mangledName": "$s9BSTEngine18BSTStabilizeStatusO6failedyA2CmF",
+            "moduleName": "BSTEngine"
+          },
+          {
+            "kind": "Var",
+            "name": "cancelled",
+            "printedName": "cancelled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeStatus.Type) -> BSTEngine.BSTStabilizeStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeStatus",
+                    "printedName": "BSTEngine.BSTStabilizeStatus",
+                    "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BSTEngine.BSTStabilizeStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeStatus",
+                        "printedName": "BSTEngine.BSTStabilizeStatus",
+                        "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BSTEngine18BSTStabilizeStatusO9cancelledyA2CmF",
+            "mangledName": "$s9BSTEngine18BSTStabilizeStatusO9cancelledyA2CmF",
+            "moduleName": "BSTEngine"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BSTEngine.BSTStabilizeStatus?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeStatus",
+                    "printedName": "BSTEngine.BSTStabilizeStatus",
+                    "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BSTEngine18BSTStabilizeStatusO8rawValueACSgSi_tcfc",
+            "mangledName": "$s9BSTEngine18BSTStabilizeStatusO8rawValueACSgSi_tcfc",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeStatusO8rawValueSivp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeStatusO8rawValueSivp",
+            "moduleName": "BSTEngine",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeStatusO8rawValueSivg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeStatusO8rawValueSivg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9BSTEngine18BSTStabilizeStatusO",
+        "mangledName": "$s9BSTEngine18BSTStabilizeStatusO",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTStabilizeWarning",
+        "printedName": "BSTStabilizeWarning",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeWarningV4codeSivp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeWarningV4codeSivp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeWarningV4codeSivg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeWarningV4codeSivg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "message",
+            "printedName": "message",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeWarningV7messageSSvp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeWarningV7messageSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeWarningV7messageSSvg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeWarningV7messageSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(code:message:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeWarning",
+                "printedName": "BSTEngine.BSTStabilizeWarning",
+                "usr": "s:9BSTEngine19BSTStabilizeWarningV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BSTEngine19BSTStabilizeWarningV4code7messageACSi_SStcfc",
+            "mangledName": "$s9BSTEngine19BSTStabilizeWarningV4code7messageACSi_SStcfc",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9BSTEngine19BSTStabilizeWarningV",
+        "mangledName": "$s9BSTEngine19BSTStabilizeWarningV",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTStabilizeRequest",
+        "printedName": "BSTStabilizeRequest",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "videoPath",
+            "printedName": "videoPath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV9videoPathSSvp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9videoPathSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV9videoPathSSvg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9videoPathSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV9videoPathSSvs",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9videoPathSSvs",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV9videoPathSSvM",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9videoPathSSvM",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "audioPath",
+            "printedName": "audioPath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvs",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvs",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvM",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9audioPathSSSgvM",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "videoCfgPath",
+            "printedName": "videoCfgPath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvs",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvs",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvM",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV12videoCfgPathSSvM",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "gyroCfgPath",
+            "printedName": "gyroCfgPath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvs",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvs",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvM",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV11gyroCfgPathSSvM",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "outputPath",
+            "printedName": "outputPath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputPathSSvp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputPathSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputPathSSvg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputPathSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputPathSSvs",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputPathSSvs",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputPathSSvM",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputPathSSvM",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "outputSize",
+            "printedName": "outputSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeOutputSize",
+                "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0Ovp",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0Ovp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeOutputSize",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                    "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0Ovg",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0Ovg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeOutputSize",
+                    "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                    "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0Ovs",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0Ovs",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0OvM",
+                "mangledName": "$s9BSTEngine19BSTStabilizeRequestV10outputSizeAA0b6OutputE0OvM",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(videoPath:audioPath:videoCfgPath:gyroCfgPath:outputPath:outputSize:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeRequest",
+                "printedName": "BSTEngine.BSTStabilizeRequest",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeOutputSize",
+                "printedName": "BSTEngine.BSTStabilizeOutputSize",
+                "usr": "s:9BSTEngine22BSTStabilizeOutputSizeO"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BSTEngine19BSTStabilizeRequestV9videoPath05audioE00d3CfgE004gyrogE006outputE00I4SizeACSS_SSSgS3SAA0b6OutputJ0Otcfc",
+            "mangledName": "$s9BSTEngine19BSTStabilizeRequestV9videoPath05audioE00d3CfgE004gyrogE006outputE00I4SizeACSS_SSSgS3SAA0b6OutputJ0Otcfc",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9BSTEngine19BSTStabilizeRequestV",
+        "mangledName": "$s9BSTEngine19BSTStabilizeRequestV",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTStabilizeResult",
+        "printedName": "BSTStabilizeResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "status",
+            "printedName": "status",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeStatus",
+                "printedName": "BSTEngine.BSTStabilizeStatus",
+                "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV6statusAA0B6StatusOvp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV6statusAA0B6StatusOvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeStatus",
+                    "printedName": "BSTEngine.BSTStabilizeStatus",
+                    "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV6statusAA0B6StatusOvg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeResultV6statusAA0B6StatusOvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorCode",
+            "printedName": "errorCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV9errorCodeSivp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV9errorCodeSivp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV9errorCodeSivg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeResultV9errorCodeSivg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "message",
+            "printedName": "message",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV7messageSSvp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV7messageSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV7messageSSvg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeResultV7messageSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "outputPath",
+            "printedName": "outputPath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV10outputPathSSvp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV10outputPathSSvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV10outputPathSSvg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeResultV10outputPathSSvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "audioIncluded",
+            "printedName": "audioIncluded",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV13audioIncludedSbvp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV13audioIncludedSbvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV13audioIncludedSbvg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeResultV13audioIncludedSbvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "warnings",
+            "printedName": "warnings",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[BSTEngine.BSTStabilizeWarning]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeWarning",
+                    "printedName": "BSTEngine.BSTStabilizeWarning",
+                    "usr": "s:9BSTEngine19BSTStabilizeWarningV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV8warningsSayAA0B7WarningVGvp",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV8warningsSayAA0B7WarningVGvp",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[BSTEngine.BSTStabilizeWarning]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSTStabilizeWarning",
+                        "printedName": "BSTEngine.BSTStabilizeWarning",
+                        "usr": "s:9BSTEngine19BSTStabilizeWarningV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV8warningsSayAA0B7WarningVGvg",
+                "mangledName": "$s9BSTEngine18BSTStabilizeResultV8warningsSayAA0B7WarningVGvg",
+                "moduleName": "BSTEngine",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(status:errorCode:message:outputPath:audioIncluded:warnings:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeResult",
+                "printedName": "BSTEngine.BSTStabilizeResult",
+                "usr": "s:9BSTEngine18BSTStabilizeResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeStatus",
+                "printedName": "BSTEngine.BSTStabilizeStatus",
+                "usr": "s:9BSTEngine18BSTStabilizeStatusO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[BSTEngine.BSTStabilizeWarning]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeWarning",
+                    "printedName": "BSTEngine.BSTStabilizeWarning",
+                    "usr": "s:9BSTEngine19BSTStabilizeWarningV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BSTEngine18BSTStabilizeResultV6status9errorCode7message10outputPath13audioIncluded8warningsAcA0B6StatusO_SiS2SSbSayAA0B7WarningVGtcfc",
+            "mangledName": "$s9BSTEngine18BSTStabilizeResultV6status9errorCode7message10outputPath13audioIncluded8warningsAcA0B6StatusO_SiS2SSbSayAA0B7WarningVGtcfc",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9BSTEngine18BSTStabilizeResultV",
+        "mangledName": "$s9BSTEngine18BSTStabilizeResultV",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BSTEngine"
+      },
+      {
+        "kind": "Import",
+        "name": "VideoProcessSDK",
+        "printedName": "VideoProcessSDK",
+        "declKind": "Import",
+        "moduleName": "BSTEngine"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSTStabilizeProcessor",
+        "printedName": "BSTStabilizeProcessor",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeProcessor",
+                "printedName": "BSTEngine.BSTStabilizeProcessor",
+                "usr": "s:9BSTEngine21BSTStabilizeProcessorC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BSTEngine21BSTStabilizeProcessorC6sharedACvpZ",
+            "mangledName": "$s9BSTEngine21BSTStabilizeProcessorC6sharedACvpZ",
+            "moduleName": "BSTEngine",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeProcessor",
+                    "printedName": "BSTEngine.BSTStabilizeProcessor",
+                    "usr": "s:9BSTEngine21BSTStabilizeProcessorC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BSTEngine21BSTStabilizeProcessorC6sharedACvgZ",
+                "mangledName": "$s9BSTEngine21BSTStabilizeProcessorC6sharedACvgZ",
+                "moduleName": "BSTEngine",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeProcessor",
+                "printedName": "BSTEngine.BSTStabilizeProcessor",
+                "usr": "s:9BSTEngine21BSTStabilizeProcessorC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BSTEngine21BSTStabilizeProcessorCACycfc",
+            "mangledName": "$s9BSTEngine21BSTStabilizeProcessorCACycfc",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "process",
+            "printedName": "process(request:progress:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BSTStabilizeRequest",
+                "printedName": "BSTEngine.BSTStabilizeRequest",
+                "usr": "s:9BSTEngine19BSTStabilizeRequestV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.Int) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Int) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BSTEngine.BSTStabilizeResult) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSTStabilizeResult",
+                    "printedName": "BSTEngine.BSTStabilizeResult",
+                    "usr": "s:9BSTEngine18BSTStabilizeResultV"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BSTEngine21BSTStabilizeProcessorC7process7request8progress10completionyAA0B7RequestV_ySicSgyAA0B6ResultVctF",
+            "mangledName": "$s9BSTEngine21BSTStabilizeProcessorC7process7request8progress10completionyAA0B7RequestV_ySicSgyAA0B6ResultVctF",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "cancel",
+            "printedName": "cancel()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BSTEngine21BSTStabilizeProcessorC6cancelyyF",
+            "mangledName": "$s9BSTEngine21BSTStabilizeProcessorC6cancelyyF",
+            "moduleName": "BSTEngine",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:9BSTEngine21BSTStabilizeProcessorC",
+        "mangledName": "$s9BSTEngine21BSTStabilizeProcessorC",
+        "moduleName": "BSTEngine",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTBundledResources.swift",
+      "kind": "StringLiteral",
+      "offset": 217,
+      "length": 26,
+      "value": "\"VideoProcessSDKResources\""
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTBundledResources.swift",
+      "kind": "Array",
+      "offset": 278,
+      "length": 150,
+      "value": "[\"VideoStab_cam0_2K.cfg\", \"VideoStab_cam0_2K_calib.bin\", \"VideoStab_cam0_4K.cfg\", \"VideoStab_cam0_4K_calib.bin\"]"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTConst.swift",
+      "kind": "BooleanLiteral",
+      "offset": 52,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "kind": "IntegerLiteral",
+      "offset": 88,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "kind": "IntegerLiteral",
+      "offset": 107,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "kind": "IntegerLiteral",
+      "offset": 127,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "kind": "IntegerLiteral",
+      "offset": 201,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "kind": "IntegerLiteral",
+      "offset": 221,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "kind": "IntegerLiteral",
+      "offset": 244,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeProcessor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 230,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}

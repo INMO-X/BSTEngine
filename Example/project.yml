@@ -1,0 +1,45 @@
+name: BSTEngine
+options:
+  bundleIdPrefix: com.inmo.example
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGNING_ALLOWED: NO
+targets:
+  BSTEngine_Example:
+    type: application
+    platform: iOS
+    sources:
+      - BSTEngine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.inmo.example.BSTEngine
+        INFOPLIST_FILE: BSTEngine/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
+  BSTEngine_ExampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - BSTEngineTests
+    dependencies:
+      - target: BSTEngine_Example
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.inmo.example.BSTEngineTests
+        CODE_SIGNING_ALLOWED: NO
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/BSTEngine_Example.app/BSTEngine_Example"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  BSTEngine_Example:
+    build:
+      targets:
+        BSTEngine_Example: all
+        BSTEngine_ExampleTests: [test]
+    test:
+      targets:
+        - BSTEngine_ExampleTests
