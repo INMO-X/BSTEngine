@@ -1,0 +1,22 @@
+PODS:
+  - BSTEngine (0.1.2)
+
+DEPENDENCIES:
+  - BSTEngine (from `https://github.com/INMO-X/BSTEngine.git`, tag `0.1.2`)
+
+EXTERNAL SOURCES:
+  BSTEngine:
+    :git: https://github.com/INMO-X/BSTEngine.git
+    :tag: 0.1.2
+
+CHECKOUT OPTIONS:
+  BSTEngine:
+    :git: https://github.com/INMO-X/BSTEngine.git
+    :tag: 0.1.2
+
+SPEC CHECKSUMS:
+  BSTEngine: 2297313523377305387764ee3874848f537b44ea
+
+PODFILE CHECKSUM: 876d4d6db92aac4e1ec8b8aedd3d00f48278091b
+
+COCOAPODS: 1.17.0
