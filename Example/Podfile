@@ -3,7 +3,7 @@ use_frameworks! :linkage => :static
 
 target 'BSTEngine_Example' do
   # pod 'BSTEngine', :path => '../'
-  pod 'BSTEngine', :git => 'https://github.com/INMO-X/BSTEngine.git', :tag => '0.1.2'
+  pod 'BSTEngine', :git => 'https://github.com/INMO-X/BSTEngine.git', :tag => '0.1.5'
 
   target 'BSTEngine_ExampleTests' do
     inherit! :search_paths

@@ -7,7 +7,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'BSTEngine', :git => 'https://github.com/INMO-X/BSTEngine.git', :tag => '0.1.2'
+  pod 'BSTEngine', :git => 'https://github.com/INMO-X/BSTEngine.git', :tag => '0.1.5'
 end
 ```
 

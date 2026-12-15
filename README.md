@@ -16,7 +16,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'BSTEngine', :git => 'https://github.com/INMO-X/BSTEngine.git', :tag => '0.1.2'
+  pod 'BSTEngine', :git => 'https://github.com/INMO-X/BSTEngine.git', :tag => '0.1.5'
 end
 ```
 
@@ -40,4 +40,4 @@ BSTStabilizeProcessor.shared.process(request: request, progress: nil) { result i
 
 模拟器上 `process` 返回失败。真机才跑防抖。`BSTLogEnabled` 是运行时开关，默认关闭。
 
-细节见 [docs/USAGE.md](docs/USAGE.md)，隐私见 [docs/PRIVACY.md](docs/PRIVACY.md)。[Example/](Example/) 用 tag `0.1.2`。
+细节见 [docs/USAGE.md](docs/USAGE.md)，隐私见 [docs/PRIVACY.md](docs/PRIVACY.md)。[Example/](Example/) 用 tag `0.1.5`。

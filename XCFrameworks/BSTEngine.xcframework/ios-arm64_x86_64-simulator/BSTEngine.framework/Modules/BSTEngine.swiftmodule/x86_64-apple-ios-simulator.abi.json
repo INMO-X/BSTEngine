@@ -2261,70 +2261,70 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTBundledResources.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTBundledResources.swift",
       "kind": "StringLiteral",
       "offset": 217,
       "length": 26,
       "value": "\"VideoProcessSDKResources\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTBundledResources.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTBundledResources.swift",
       "kind": "Array",
       "offset": 278,
       "length": 150,
       "value": "[\"VideoStab_cam0_2K.cfg\", \"VideoStab_cam0_2K_calib.bin\", \"VideoStab_cam0_4K.cfg\", \"VideoStab_cam0_4K_calib.bin\"]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTConst.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTConst.swift",
       "kind": "BooleanLiteral",
       "offset": 52,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
       "kind": "IntegerLiteral",
       "offset": 88,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
       "kind": "IntegerLiteral",
       "offset": 107,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
       "kind": "IntegerLiteral",
       "offset": 127,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
       "kind": "IntegerLiteral",
       "offset": 201,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
       "kind": "IntegerLiteral",
       "offset": 221,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeModels.swift",
       "kind": "IntegerLiteral",
       "offset": 244,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.mcRFUpFtN2\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeProcessor.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/bstengine-build-XXXX.cF7LcCoNfF\/BSTEngine\/Sources\/BSTEngine\/Classes\/Stabilize\/BSTStabilizeProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 230,
       "length": 5,

@@ -5,7 +5,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'BSTEngine'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO BST video stabilization wrapper (static XCFramework)'
   s.description      = <<-DESC
   BST 视频防抖静态二进制。厂商 VideoProcessSDK / BSTVideoStab 仅 iphoneos arm64，
